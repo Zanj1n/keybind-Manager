@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "keybindmanager",
+  "version": "${version}",
+  "name": "Advanced Keybind Manager",
+  "description": "Profiles, v2 JSON import/export, backups, macros (extensible), and keybind tools.",
+  "icon": "assets/keybindmanager/icon.png",
+  "authors": ["Zanjin"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.keybindmanager.KeybindManagerMod"],
+    "modmenu": ["com.keybindmanager.ui.ModMenuEntry"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": ">=1.21.3 <=1.21.11",
+    "fabric-api": "*",
+    "modmenu": ">=11.0.0",
+    "ukulib": ">=1.0.0"
+  }
+}
+

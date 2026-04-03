@@ -1,0 +1,19 @@
+{
+  "type": "keybindmanager:preset",
+  "schema": 1,
+  "name": "Example Preset",
+  "minecraftVersion": "1.21.11",
+  "createdAtEpochMs": 0,
+  "updatedAtEpochMs": 0,
+  "vanillaKeybinds": [
+    {
+      "translationKey": "key.jump",
+      "category": "minecraft:movement",
+      "keyCode": "key.keyboard.space",
+      "ctrl": false,
+      "shift": false,
+      "alt": false
+    }
+  ]
+}
+

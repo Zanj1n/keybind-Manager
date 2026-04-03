@@ -1,0 +1,15 @@
+{
+  "keybindmanager.title": "Advanced Keybind Manager",
+  "key.categories.keybindmanager": "Keybind Manager",
+  "key.keybindmanager.open_gui": "Open Advanced Keybind Manager",
+  "key.keybindmanager.open_presets": "Open preset browser",
+  "key.keybindmanager.hotkey_1": "Quick-load preset (slot 1)",
+  "key.keybindmanager.hotkey_2": "Quick-load preset (slot 2)",
+  "key.keybindmanager.hotkey_3": "Quick-load preset (slot 3)",
+  "key.keybindmanager.hotkey_4": "Quick-load preset (slot 4)",
+  "key.keybindmanager.hotkey_5": "Quick-load preset (slot 5)",
+  "key.keybindmanager.hotkey_6": "Quick-load preset (slot 6)",
+  "key.keybindmanager.hotkey_7": "Quick-load preset (slot 7)",
+  "key.keybindmanager.hotkey_8": "Quick-load preset (slot 8)"
+}
+

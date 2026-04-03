@@ -1,0 +1,15 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Loom
+.loom/
+loom-cache/
+
+# Run configs
+run/
+
+# OS junk
+.DS_Store
+Thumbs.db
